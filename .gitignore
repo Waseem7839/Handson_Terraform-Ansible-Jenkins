@@ -1,0 +1,6 @@
+# Ignore everything
+*
+
+# Keep only app_server.tf and .gitignore
+!app_server.tf
+!.gitignore
